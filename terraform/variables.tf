@@ -17,3 +17,7 @@ variable "ami_id" {
   type    = string
   default = ""
 }
+variable "ssh_public_key_path" {
+  type    = string
+  default = "~/.ssh/cafeteria-aroma.pub"
+}
